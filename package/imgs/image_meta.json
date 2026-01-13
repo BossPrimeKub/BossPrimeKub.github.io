@@ -1,0 +1,132 @@
+[
+  {
+    "query": "modern clean recipe search web application interface design screenshot",
+    "image_info": {
+      "url": "https://cdn.dribbble.com/userupload/12229150/file/original-25f3ed79d2c2273eb30f293dd8fa8ef1.jpg?format=webp&resize=1440x&vertical=center",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 159534,
+      "width": 1440,
+      "height": 1080,
+      "total_pixels": 1555200,
+      "basic_score": 0.8781820969921768,
+      "file_name": "modern-recipe-search-web-app-ui-design-mockup.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 95.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 95.0,
+      "explanation": "The image is an excellent representation of a modern recipe web app UI. It showcases a cohesive design system across both desktop and mobile views with high aesthetic quality, clear typography, and relevant features like search icons and recipe categorization. The resolution is high, allowing for close inspection of UI elements.",
+      "file_name": "modern-recipe-search-web-app-ui-design-mockup.jpg",
+      "caption": "A comprehensive UI design presentation for a modern food and recipe application named 'CookBook'. The layout includes responsive web and mobile screens featuring vibrant yellow and deep green color schemes, high-quality food imagery of pizzas and burgers, clear serif headlines, and intuitive navigation elements for searching recipes and food news.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "modern clean recipe search web application interface design screenshot",
+    "image_info": {
+      "url": "https://cdn.dribbble.com/users/2742725/screenshots/16571028/media/253cb15127369c1fc867127768219326.png?format=webp&resize=1440x&vertical=center",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 100668,
+      "width": 1440,
+      "height": 1080,
+      "total_pixels": 1555200,
+      "basic_score": 0.8729153966608396,
+      "file_name": "modern-food-web-app-ui-design-mockup.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 92.0,
+      "explanation": "The image showcases a high-quality, modern web interface with a clean layout and professional aesthetic. Although primarily a meal delivery service design, it perfectly illustrates the UI elements needed for a recipe search app, including search icons, navigation menus, and meal image grids.",
+      "file_name": "modern-food-web-app-ui-design-mockup.jpg",
+      "caption": "A UI design mockup for a food web application named 'Gusto', featuring a dark-themed hero section with a salmon dish, a step-by-step 'How It Works' guide with illustrations, and a grid displaying favorite meal options.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "modern clean recipe search web application interface design screenshot",
+    "image_info": {
+      "url": "https://cdn.dribbble.com/userupload/12911113/file/still-df41c0415203dde707c6a3d8545c5e80.png?format=webp&resize=1440x&vertical=center",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 128874,
+      "width": 1440,
+      "height": 1080,
+      "total_pixels": 1555200,
+      "basic_score": 0.8754801513997901,
+      "file_name": "modern-recipe-app-ui-screens-dark-light-mode.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 95.0,
+      "watermark_score": 90.0,
+      "overall_score": 90.0,
+      "explanation": "The image showcases a high-quality, professional UI design that fits the 'modern' and 'recipe search' criteria excellent. While the query specifies a 'web app', the aspect ratio and layout (bottom navigation, status bar spacing) are distinct to mobile applications. However, it is still highly relevant for mobile-first web design. The image is crisp with a small, unobtrusive logo in the bottom right corner.",
+      "file_name": "modern-recipe-app-ui-screens-dark-light-mode.jpg",
+      "caption": "Three mobile UI screens displaying a modern healthy food recipe app design, featuring an onboarding screen with food photography, a dark-themed recipe search list, and a detailed poke bowl ingredient view.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "modern clean recipe search web application interface design screenshot",
+    "image_info": {
+      "url": "https://cdn.dribbble.com/users/4646232/screenshots/20259498/media/782209435c35a1e966b3e64c47af0842.png?format=webp&resize=1440x&vertical=center",
+      "img_format": "WEBP",
+      "mode": "RGB",
+      "file_size": 89834,
+      "width": 1440,
+      "height": 1080,
+      "total_pixels": 1555200,
+      "basic_score": 0.8719110399505516,
+      "file_name": "modern_recipe_app_ui_design_mockup.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 85.0,
+      "clarity_score": 95.0,
+      "watermark_score": 100.0,
+      "overall_score": 90.0,
+      "explanation": "The image features a high-quality, modern UI design for a recipe application. Although the search query specifies a 'web app' and the image displays a mobile interface layout, the design elements (clean aesthetic, search functionality, ingredient breakdown) are highly relevant and transferable. The visual presentation is professional and sharp.",
+      "file_name": "modern_recipe_app_ui_design_mockup.jpg",
+      "caption": "Three screens of a modern mobile recipe application UI design, featuring a spicy ramen recipe detail page, a home search interface with food categories, and a nutritional report dashboard with charts.",
+      "recommend": true,
+      "error": ""
+    }
+  },
+  {
+    "query": "modern clean recipe search web application interface design screenshot",
+    "image_info": {
+      "url": "https://uizard.io/static/5bf66beaf968725b343f6c4c48514a97/a8e47/1c640c0f6fbaf3af3d05a4183255d1456af8ad64-1440x835.png",
+      "img_format": "PNG",
+      "mode": "P",
+      "file_size": 137449,
+      "width": 1440,
+      "height": 835,
+      "total_pixels": 1202400,
+      "basic_score": 0.9185580377954513,
+      "file_name": "modern-veglife-recipe-app-ui-design.jpg"
+    },
+    "llm_score": {
+      "success": true,
+      "relevance_score": 90.0,
+      "clarity_score": 95.0,
+      "watermark_score": 60.0,
+      "overall_score": 80.0,
+      "explanation": "The image showcases a high-quality, modern user interface design that perfectly matches the 'recipe search' and 'modern' criteria. The aesthetics are clean and professional. However, a prominent 'Pro' badge overlay in the top right corner acts as a watermark, slightly detracting from the pure visual presentation.",
+      "file_name": "modern-veglife-recipe-app-ui-design.jpg",
+      "caption": "Three mobile interface screens for a vegetarian recipe application titled 'VegLife', displaying an onboarding illustration, a user profile, and a recipe search feed with food photography.",
+      "recommend": true,
+      "error": ""
+    }
+  }
+]
